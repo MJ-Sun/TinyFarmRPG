@@ -1,0 +1,166 @@
+# Mac
+.DS_Store
+**/.DS_Store
+**/*.$*
+
+# IDE
+.config/
+.idea/
+.vscode/
+.cursor/
+.worktrees/
+.playwright-mcp/
+.obsidian/
+
+# build
+build/
+build-*/
+build_*/
+cmake-build-*/
+*-darwin
+*-Darwin
+
+# msc
+.clang-tidy
+.cache/
+Doxyfile
+doc/
+doxygen_*
+lecture_plan/.obsidian/
+.record/
+
+# 玩家偏好（runtime 在 build 目录写入，不进 source repo）
+config/user_settings.json
+
+# prebuilt
+prebuilt/
+
+# external
+# 依赖源码不进仓库：由 tools/dev/fetch-deps.ps1 从镜像拉取到 external/
+external/*
+!external/glad/
+!external/imgui/
+!external/miniaudio/
+!external/stb/
+
+# 内置第三方的冗余目录（examples/docs/misc 构建用不到，含大量 .vcxproj）
+external/imgui/examples/
+external/imgui/docs/
+external/imgui/misc/
+
+# 仓库精简：素材与设计文档另行分发，不进版本库
+# （assets/ 缺失时 CMake 会跳过资源复制，见 cmake/scripts/CopyAssets.cmake）
+assets/
+plans/
+lecture_plans/
+docs/
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.pdb
+*.out
+*.app
+*.-Darwin
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dev-debug.log
+# Dependency directories
+node_modules/
+# Environment variables
+.env
+# Editor directories and files
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# OS specific
+
+# Task files
+tasks.json
+tasks/ 
+
+# Tiled
+**/*.tiled-session
+
+# Saves
+saves/*.json
+
+# AI config
+.agents
+.agent
+.claude
+.codex
+.cursor
+.gemini
+.goose
+.kiro
+.openai
+.windsurf
+.opencode
+
+# ImGui runtime layout
+imgui.ini
+
+# ref
+lecture_plans/ref/
+
+# Visual Studio / MSVC 中间产物（build/ 之外的兜底）
+.vs/
+*.ilk
+*.exp
+*.tlog
+*.idb
+*.ipdb
+*.iobj
+*.VC.db
+*.VC.VC.opendb
+
+# CMake 用户本地文件
+CMakeUserPresets.json
+compile_commands.json
+
+# Windows 资源管理器
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# 下载中转的依赖/素材压缩包
+*.zip
+*.7z
+*.tar.gz
+*.tar.xz

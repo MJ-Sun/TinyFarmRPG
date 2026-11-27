@@ -1,0 +1,46 @@
+body {
+    pointer-events: none;
+}
+
+#item-tooltip-panel {
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: auto;
+    height: auto;
+    min-width: 104dp;
+    min-height: 8dp;
+    padding: 8dp;
+    decorator: ninepatch(tooltip-panel-bg, tooltip-panel-bg-inner, 1.0);
+    pointer-events: none;
+}
+
+#item-tooltip-name,
+#item-tooltip-category,
+#item-tooltip-description {
+    color: #000000ff;
+    max-width: 240dp;
+    white-space: pre-wrap;
+    word-break: break-word;
+    pointer-events: none;
+}
+
+#item-tooltip-name {
+    font-size: 0.75rem;
+    line-height: 12dp;
+    font-effect: shadow(1dp 1dp #ffffffcc);
+    margin-bottom: 2dp;
+}
+
+#item-tooltip-category {
+    color: #333333ff;
+    font-size: 0.5625rem;
+    line-height: 9dp;
+    margin-bottom: 2dp;
+}
+
+#item-tooltip-description {
+    font-size: 0.625rem;
+    line-height: 10dp;
+}

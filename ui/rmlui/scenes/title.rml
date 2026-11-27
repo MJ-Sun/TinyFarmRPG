@@ -1,0 +1,28 @@
+<rml>
+<head>
+    <link type="text/rcss" href="../theme/base.rcss"/>
+    <link type="text/rcss" href="../theme/reset.rcss"/>
+    <link type="text/rcss" href="../theme/nav.rcss"/>
+    <link type="text/rcss" href="../theme/spritesheet.rcss"/>
+    <link type="text/rcss" href="../theme/menu_widgets.rcss"/>
+    <link type="text/rcss" href="title.rcss"/>
+</head>
+<body class="tf-screen-root tf-nav-root" data-model="title_scene">
+    <img id="title-bg" src="../../../assets/textures/UI/farm-rpg-bg.png"/>
+    <img id="title-logo" src="../../../assets/textures/UI/farm-rpg-logo.png"/>
+
+    <div id="title-error" data-visible="show_error">{{ error_text }}</div>
+
+    <div id="title-buttons">
+        <button id="title-start-button" class="tf-button-secondary title-button" data-event-click="start" data-i18n="title.start">Start</button>
+        <button id="title-load-button" class="tf-button-secondary title-button" data-event-click="load" data-i18n="common.load">Load</button>
+        <button id="title-exit-button" class="tf-button-secondary title-button" data-event-click="exit" data-i18n="title.exit">Exit</button>
+    </div>
+
+    <button id="title-menu-button"
+            class="tf-icon-button icon-menu"
+            title="Menu"
+            data-i18n-title="common.menu"
+            data-event-click="menu"></button>
+</body>
+</rml>

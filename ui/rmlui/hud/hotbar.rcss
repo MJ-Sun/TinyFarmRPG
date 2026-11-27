@@ -1,0 +1,77 @@
+body {
+    pointer-events: none;
+}
+
+#hotbar-panel {
+    position: absolute;
+    left: 134dp;
+    bottom: 5dp;
+    width: 356dp;
+    height: 32dp;
+    padding: 8dp;
+    decorator: ninepatch(hotbar-panel-bg, hotbar-panel-bg-inner, 1.0);
+    pointer-events: none;
+}
+
+#hotbar-slots {
+    width: 356dp;
+    height: 32dp;
+    display: flex;
+    flex-direction: row;
+    gap: 4dp;
+    pointer-events: none;
+}
+
+.hotbar-slot {
+    width: 32dp;
+    height: 32dp;
+    decorator: ninepatch(hotbar-slot-bg, hotbar-slot-bg-inner, 1.0);
+}
+
+.hotbar-slot-selected {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 32dp;
+    height: 32dp;
+    decorator: ninepatch(hotbar-selected-bg, hotbar-selected-bg-inner, 1.0);
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.hotbar-slot.is-active .hotbar-slot-selected {
+    visibility: visible;
+}
+
+.hotbar-slot-drag-proxy:drag {
+    opacity: 0.75;
+}
+
+.hotbar-slot-icon {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 32dp;
+    height: 32dp;
+    pointer-events: none;
+    visibility: hidden;
+}
+
+.hotbar-slot-count {
+    position: absolute;
+    right: 2dp;
+    bottom: -1dp;
+    width: 24dp;
+    height: 14dp;
+    text-align: right;
+    color: #ffffffff;
+    font-size: 1rem;
+    line-height: 14dp;
+    font-effect: shadow(1dp 1dp #000000cc);
+    pointer-events: none;
+}
+
+.hotbar-slot.has-item .hotbar-slot-icon,
+.hotbar-slot-drag-proxy.has-item .hotbar-slot-icon {
+    visibility: visible;
+}

@@ -1,0 +1,63 @@
+#save-slot-panel {
+    left: 132dp;
+    top: 32dp;
+    width: 328dp;
+    height: 248dp;
+    padding: 24dp;
+}
+
+#save-slot-grid {
+    width: 328dp;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8dp;
+}
+
+.save-slot-cell {
+    width: 160dp;
+}
+
+.save-slot-button {
+    width: 160dp;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+#save-slot-back {
+    margin-top: 24dp;
+    margin-left: 84dp;
+}
+
+.save-slot-back-button {
+    width: 160dp;
+}
+
+#save-slot-confirm-panel {
+    left: 180dp;
+    top: 110dp;
+    width: 232dp;
+    height: 92dp;
+    padding: 24dp;
+}
+
+#save-slot-confirm-text {
+    width: 100%;
+    text-align: center;
+    color: #ffffffff;
+    font-effect: shadow(1dp 1dp #000000cc);
+}
+
+#save-slot-confirm-actions {
+    margin-top: 20dp;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 12dp;
+}
+
+.save-slot-confirm-button {
+    width: 100dp;
+}
